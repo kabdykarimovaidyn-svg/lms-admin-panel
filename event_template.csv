@@ -1,0 +1,14 @@
+# Шаблон создания мероприятия (LMS Admin Panel)
+# 1) Заполните детали мероприятия (key,value)
+# 2) Перечислите табельные номера участников после строки tab_number
+direction,HSE
+date,2026-07-15
+city,Астана
+address,ул. Достык 1
+format,offline
+trainer,Иванов И.И.
+link,
+tab_number
+10001
+10002
+10003
